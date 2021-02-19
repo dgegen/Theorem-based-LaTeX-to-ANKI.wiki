@@ -1,5 +1,3 @@
-# Theorem based LaTeX to ANKI
-
 ## The goal
 We would to create and edit an Anki deck collectively. Furthermore, we would like to write our Deck in LaTeX and our favorit text editor. 
 We would also like to write our files in the usual theorem based style and share them using a version control system such as git or the collaborative cloudbased LaTex editor overleaf.
